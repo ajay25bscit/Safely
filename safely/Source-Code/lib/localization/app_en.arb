@@ -1,0 +1,288 @@
+{
+  "@@locale": "en",
+  "appName": "SAFELY",
+  "appTagline": "Know Your Rights. Stay Safe.",
+  "loading": "Loading...",
+  "errorTitle": "Something went wrong",
+  "errorBody": "We couldn't load your offline library. Please try again.",
+  "retry": "Retry",
+  "cancel": "Cancel",
+  "close": "Close",
+  "ok": "OK",
+  "call": "Call",
+  "viewAll": "View all",
+  "back": "Back",
+
+  "onboardTitle1": "Know your rights, every day",
+  "onboardBody1": "Explore clear, practical guidance on personal, family, workplace, cyber, consumer and road safety rights in India.",
+  "onboardTitle2": "Learn in English or Tamil",
+  "onboardBody2": "Switch languages anytime. Every topic, quiz and safety tip is available in both languages, completely offline.",
+  "onboardTitle3": "Act safely in an emergency",
+  "onboardBody3": "One tap to call 112 and other official helplines, plus quizzes to help you prepare before a crisis.",
+  "skip": "Skip",
+  "next": "Next",
+  "getStarted": "Get Started",
+  "onboardStep": "Step {current} of {total}",
+  "@onboardStep": {
+    "placeholders": {
+      "current": {"type": "int"},
+      "total": {"type": "int"}
+    }
+  },
+
+  "navHome": "Home",
+  "navLearn": "Learn",
+  "navQuiz": "Quiz",
+  "navSaved": "Saved",
+  "navEmergency": "Emergency",
+
+  "homeGreeting": "Namaste, stay informed",
+  "homeWelcomeTitle": "How can we help you stay safe today?",
+  "homeSearchHint": "Search rights, topics or keywords",
+  "homeCategories": "Safety categories",
+  "homeDailyTip": "Daily safety tip",
+  "homeFeatured": "Featured topic",
+  "homeContinue": "Continue learning",
+  "homeStartHere": "Start here",
+  "homeQuizTitle": "Test your awareness",
+  "homeQuizSubtitle": "Short quizzes with clear explanations",
+  "homeEmergencyTitle": "Emergency help",
+  "homeEmergencySubtitle": "Call 112 or a helpline quickly",
+  "homeProgressTitle": "Your learning progress",
+  "homeProgressSubtitle": "{completed} of {total} topics completed",
+  "@homeProgressSubtitle": {
+    "placeholders": {
+      "completed": {"type": "int"},
+      "total": {"type": "int"}
+    }
+  },
+  "homeQuickActions": "Quick actions",
+  "homeFeaturedBadge": "Featured",
+  "homeTipOfDay": "Tip of the day",
+  "minRead": "{minutes} min read",
+  "@minRead": {
+    "placeholders": {"minutes": {"type": "int"}}
+  },
+  "startQuiz": "Start quiz",
+  "viewProgress": "View progress",
+  "callNow": "Call now",
+
+  "learnTitle": "Safety categories",
+  "learnSubtitle": "Choose a category to explore your rights and practical steps.",
+  "topicsCount": "{count} topics",
+  "@topicsCount": {
+    "placeholders": {"count": {"type": "int"}}
+  },
+  "searchTitle": "Search",
+  "searchHint": "Search topics, categories or keywords",
+  "searchPrompt": "Type a word like 'FIR', 'POSH', 'UPI', 'helmet' or '112'.",
+  "searchNoResults": "No topics found",
+  "searchNoResultsBody": "Try a different word or browse the safety categories.",
+  "searchResults": "{count} results",
+  "@searchResults": {
+    "placeholders": {"count": {"type": "int"}}
+  },
+  "searchClear": "Clear search",
+  "searchBrowse": "Browse categories",
+  "searchAllTopics": "All topics",
+
+  "topicOverview": "Overview",
+  "topicMeaning": "What it means",
+  "topicRights": "Important rights",
+  "topicExample": "Real-life example",
+  "topicActions": "Recommended actions",
+  "topicNextSteps": "Lawful next steps",
+  "topicPrecautions": "Safety precautions",
+  "topicSources": "Official references",
+  "topicLastReviewed": "Last reviewed: {date}",
+  "@topicLastReviewed": {
+    "placeholders": {"date": {"type": "String"}}
+  },
+  "topicBookmark": "Bookmark",
+  "topicBookmarked": "Bookmarked",
+  "topicMarkComplete": "Mark as completed",
+  "topicCompleted": "Completed",
+  "topicMarkIncomplete": "Mark as not completed",
+  "topicQuizCta": "Test your knowledge",
+  "topicQuizCtaBody": "Answer 6 quick questions in this category.",
+  "topicNotCompleted": "Not completed yet",
+  "topicCompletedBanner": "You have completed this topic",
+  "topicDisclaimer": "General awareness only. Laws and procedures can change. For your specific situation, consult a qualified lawyer or approach DLSA (15100).",
+  "topicNotFound": "Topic not found",
+  "topicReadTime": "{minutes} min read",
+  "@topicReadTime": {
+    "placeholders": {"minutes": {"type": "int"}}
+  },
+
+  "quizTitle": "Safety quiz",
+  "quizSubtitle": "Check your understanding and learn from every answer.",
+  "quizChooseCategory": "Choose a quiz",
+  "quizAllCategories": "All categories",
+  "quizAllCategoriesDesc": "60 questions mixed from every category",
+  "quizCategoryDesc": "{count} questions",
+  "@quizCategoryDesc": {
+    "placeholders": {"count": {"type": "int"}}
+  },
+  "quizStart": "Start quiz",
+  "quizQuestion": "Question {current} of {total}",
+  "@quizQuestion": {
+    "placeholders": {
+      "current": {"type": "int"},
+      "total": {"type": "int"}
+    }
+  },
+  "quizCorrect": "Correct!",
+  "quizIncorrect": "Not quite",
+  "quizCorrectAnswer": "Correct answer: {answer}",
+  "@quizCorrectAnswer": {
+    "placeholders": {"answer": {"type": "String"}}
+  },
+  "quizExplanation": "Why this matters",
+  "quizNext": "Next question",
+  "quizFinish": "See my result",
+  "quizResultTitle": "Quiz complete",
+  "quizScore": "{correct} out of {total} correct",
+  "@quizScore": {
+    "placeholders": {
+      "correct": {"type": "int"},
+      "total": {"type": "int"}
+    }
+  },
+  "quizPercentage": "{percent}%",
+  "@quizPercentage": {
+    "placeholders": {"percent": {"type": "int"}}
+  },
+  "quizGreat": "Excellent! You know your rights well.",
+  "quizGood": "Good work. Review the explanations to strengthen your knowledge.",
+  "quizKeepLearning": "Keep learning. Read the topic guides and try again.",
+  "quizRetake": "Retake quiz",
+  "quizBackToQuiz": "Back to quiz",
+  "quizHistory": "Recent attempts",
+  "quizNoHistory": "No quiz attempts yet. Take your first quiz to see your progress.",
+  "quizBest": "Best score: {percent}%",
+  "@quizBest": {
+    "placeholders": {"percent": {"type": "int"}}
+  },
+  "quizAttempts": "{count} attempts",
+  "@quizAttempts": {
+    "placeholders": {"count": {"type": "int"}}
+  },
+  "quizReviewNote": "Explanations are shown after each answer.",
+  "quizReviewAnswers": "Review answers",
+  "quizYourAnswer": "Your answer: {answer}",
+  "@quizYourAnswer": {
+    "placeholders": {"answer": {"type": "String"}}
+  },
+  "quizExitTitle": "Leave quiz?",
+  "quizExitBody": "Your current attempt will be lost.",
+  "quizExitConfirm": "Leave",
+  "quizExitStay": "Keep going",
+  "quizSelectAnswer": "Select an answer to continue",
+
+  "emergencyTitle": "Emergency help",
+  "emergencyIntro": "Tap a helpline to call. Stay calm and share your exact location.",
+  "emergencyDisclaimer": "SAFELY is not an emergency response service. It does not send help, track your location or contact anyone. In an emergency, dial 112 directly on your phone.",
+  "emergencyCallTitle": "Call {number}?",
+  "@emergencyCallTitle": {
+    "placeholders": {"number": {"type": "String"}}
+  },
+  "emergencyCallBody": "You are about to call {name} ({number}). If this is not a life-threatening emergency, consider the right helpline.",
+  "@emergencyCallBody": {
+    "placeholders": {
+      "name": {"type": "String"},
+      "number": {"type": "String"}
+    }
+  },
+  "emergencyCallConfirm": "Call now",
+  "emergencyTapToCall": "Tap to call",
+  "emergencyAvailable": "24x7",
+  "emergencyNote": "Calls are handled by government or official helpline teams, not by SAFELY.",
+  "helpline112Name": "ERSS Emergency Response",
+  "helpline112Purpose": "Police, fire, ambulance and other immediate emergencies across India.",
+  "helpline181Name": "Women Helpline",
+  "helpline181Purpose": "Support for women facing violence, harassment or distress.",
+  "helpline1098Name": "Child Helpline",
+  "helpline1098Purpose": "Care and protection for children in danger or need.",
+  "helpline1930Name": "Cyber Fraud Helpline",
+  "helpline1930Purpose": "Report online financial fraud quickly so transfers can be frozen.",
+  "helpline15100Name": "NALSA Legal Aid Helpline",
+  "helpline15100Purpose": "Free legal aid, advice and access to legal services.",
+  "helpline14567Name": "Elder Line",
+  "helpline14567Purpose": "Guidance, emotional support and referrals for senior citizens.",
+  "helpline1915Name": "National Consumer Helpline",
+  "helpline1915Purpose": "Consumer complaints, guidance and grievance redress.",
+  "helpline14416Name": "Tele-MANAS",
+  "helpline14416Purpose": "Free 24x7 mental health support and counselling.",
+  "emergencyCategoryTitle": "Other official helplines",
+  "emergencyQuickTipTitle": "Before you call",
+  "emergencyQuickTip1": "Know your exact location or nearest landmark.",
+  "emergencyQuickTip2": "Say what happened and how many people need help.",
+  "emergencyQuickTip3": "Keep the phone line free for a callback.",
+  "emergencyNumberNotFound": "Unable to open the dialer. Please dial the number manually.",
+
+  "savedTitle": "Bookmarks",
+  "savedSubtitle": "Your saved topics for quick revision.",
+  "savedEmpty": "No bookmarks yet",
+  "savedEmptyBody": "Tap the bookmark icon on any topic to save it here for quick access offline.",
+  "savedBrowse": "Browse topics",
+
+  "settingsTitle": "Settings",
+  "settingsAppearance": "Appearance",
+  "settingsAppearanceSubtitle": "Choose light, dark or follow your device",
+  "settingsThemeSystem": "System",
+  "settingsThemeLight": "Light",
+  "settingsThemeDark": "Dark",
+  "settingsLanguage": "Language",
+  "settingsLanguageSubtitle": "Applies to menus, topics, quizzes and tips",
+  "settingsEnglish": "English",
+  "settingsTamil": "தமிழ்",
+  "settingsNotifications": "Daily safety reminder",
+  "settingsNotificationsSubtitle": "A short daily tip at 9:00 AM",
+  "settingsNotificationsOn": "Daily reminder scheduled",
+  "settingsNotificationsOff": "Daily reminder turned off",
+  "settingsNotificationsDenied": "Notification permission was not granted. Enable it in device settings.",
+  "settingsLearningProgress": "Learning progress",
+  "settingsLearningProgressSubtitle": "See completed topics, quiz attempts and scores",
+  "settingsAbout": "About SAFELY",
+  "settingsPrivacy": "Privacy policy",
+  "settingsDisclaimer": "Disclaimer",
+  "settingsVersion": "Version {version}",
+  "@settingsVersion": {
+    "placeholders": {"version": {"type": "String"}}
+  },
+  "settingsLegal": "Legal & information",
+  "settingsDataNote": "Your data stays on this device",
+
+  "progressTitle": "Learning progress",
+  "progressOverall": "Overall completion",
+  "progressCompletedTopics": "Topics completed",
+  "progressQuizAttempts": "Quiz attempts",
+  "progressBestScore": "Best quiz score",
+  "progressBookmarks": "Bookmarks",
+  "progressCategoriesStarted": "Categories started",
+  "progressContinue": "Continue learning",
+  "progressNoActivity": "No progress yet",
+  "progressNoActivityBody": "Open a topic or take a quiz to start tracking your progress.",
+  "progressExplore": "Explore topics",
+  "progressByCategory": "Category breakdown",
+  "progressCompletedCount": "{completed}/{total}",
+  "@progressCompletedCount": {
+    "placeholders": {
+      "completed": {"type": "int"},
+      "total": {"type": "int"}
+    }
+  },
+  "progressInsightTitle": "Keep going",
+  "progressInsightBody": "Small steps add up. Read one topic today and try its quiz.",
+  "progressPercentValue": "{percent}%",
+  "@progressPercentValue": {
+    "placeholders": {"percent": {"type": "int"}}
+  },
+
+  "aboutTitle": "About SAFELY",
+  "aboutBody": "SAFELY is a free, offline-first safety rights awareness app for people in India. It explains 40 practical topics across 10 safety categories in English and Tamil, with 60 quiz questions and daily safety tips. Content is based on Indian laws and official sources, with a last-reviewed date on every topic.\n\nSAFELY is an educational project. It does not provide legal representation or emergency response. For free legal aid, call NALSA at 15100. In an emergency, call 112.",
+  "privacyTitle": "Privacy policy",
+  "privacyBody": "SAFELY works fully offline. It does not require an account, does not connect to a backend, and does not collect, transmit or sell your personal data.\n\nYour language, theme, notification preference, bookmarks, quiz results and learning progress are stored only on your device in a local database and app preferences. If you enable the daily reminder, Android schedules a local notification on your device.\n\nIf you call a helpline or open an official link, your phone's dialer or browser handles it under that service's own privacy practices. Clearing app data removes all locally stored information.",
+  "disclaimerTitle": "Disclaimer",
+  "disclaimerBody": "SAFELY provides general legal awareness and safety education, not legal advice. Laws, rules, schemes, helpline numbers and procedures may change. The content was last reviewed on 23 December 2026.\n\nAlways verify current details with official sources or a qualified lawyer. Helplines and emergency services are operated by government or other official bodies; SAFELY does not answer calls or dispatch help. In an emergency, call 112. For free legal aid, call NALSA at 15100. If you are in immediate danger, do not wait for the app."
+}

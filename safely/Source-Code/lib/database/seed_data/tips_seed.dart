@@ -1,0 +1,88 @@
+const List<Map<String, Object?>> kSafetyTipsSeed = [
+  {
+    "id": 1,
+    "title_en": "Save 112 and 15100 on every phone",
+    "title_ta": "ஒவ்வொரு போனிலும் 112, 15100 சேமிக்கவும்",
+    "description_en": "112 connects you to police, fire or ambulance services. 15100 is NALSA's free legal aid helpline. Save both before you need them.",
+    "description_ta": "112 காவல், தீயணைப்பு அல்லது ஆம்புலன்ஸ் உதவிக்கு இணைக்கிறது. 15100 என்பது NALSA-வின் இலவச சட்ட உதவி எண். தேவைப்படும் முன்பே இரண்டையும் சேமிக்கவும்.",
+  },
+  {
+    "id": 2,
+    "title_en": "No genuine agency asks for OTP or a 'verification' transfer",
+    "title_ta": "உண்மையான அரசு அமைப்பு எதுவும் OTP அல்லது 'சரிபார்ப்பு' பணப்பரிவர்த்தனை கேட்காது",
+    "description_en": "Banks, police and courts never ask you to share an OTP, PIN or move money to a 'safe account'. Hang up and call 1930 if you suspect fraud.",
+    "description_ta": "வங்கி, காவல்துறை அல்லது நீதிமன்றம் OTP, PIN பகிரவோ 'பாதுகாப்பான கணக்கு'க்கு பணம் அனுப்பவோ கேட்காது. சந்தேகம் இருந்தால் அழைப்பை துண்டித்து 1930-ஐ அழைக்கவும்.",
+  },
+  {
+    "id": 3,
+    "title_en": "A free copy of the FIR is your right",
+    "title_ta": "FIR-இன் இலவச நகல் பெறுவது உங்கள் உரிமை",
+    "description_en": "For a cognizable offence, any police station must register a Zero FIR and give the informant or victim a copy free of cost. Keep it safe.",
+    "description_ta": "குற்றவியல் வழக்கில் எந்த காவல் நிலையமும் பூஜ்ய எஃப்ஐஆர் பதிவு செய்து புகாரளிப்பவருக்கு அல்லது பாதிக்கப்பட்டவருக்கு இலவச நகல் வழங்க வேண்டும். அதை பாதுகாப்பாக வைக்கவும்.",
+  },
+  {
+    "id": 4,
+    "title_en":
+        "A workplace with 10 or more workers needs an Internal Committee",
+    "title_ta": "10 அல்லது அதற்கு மேற்பட்ட பணியாளர்கள் உள்ள பணியிடத்தில் உள் குழு அவசியம்",
+    "description_en": "Under the POSH Act, ask HR for the Internal Committee's contact details. A written complaint can be filed within 3 months of the incident.",
+    "description_ta": "POSH சட்டத்தின் கீழ், உள் குழுவின் தொடர்பு விவரங்களை HR-இடம் கேளுங்கள். சம்பவம் நடந்த 3 மாதங்களுக்குள் எழுத்துப்பூர்வ புகார் அளிக்கலாம்.",
+  },
+  {
+    "id": 5,
+    "title_en": "Never pay to 'receive' money on UPI",
+    "title_ta": "UPI-இல் பணம் 'பெற' ஒருபோதும் பணம் செலுத்த வேண்டாம்",
+    "description_en": "Scanning a QR code or entering your UPI PIN sends money out of your account. It is never needed to receive a payment.",
+    "description_ta": "QR குறியீட்டை ஸ்கேன் செய்வதும் UPI PIN உள்ளிடுவதும் உங்கள் கணக்கிலிருந்து பணத்தை அனுப்பும். பணம் பெற இவை தேவையில்லை.",
+  },
+  {
+    "id": 6,
+    "title_en": "Helmets and seat belts work only when used correctly",
+    "title_ta": "ஹெல்மெட் மற்றும் சீட்பெல்ட் சரியாக பயன்படுத்தினால் மட்டுமே பாதுகாக்கும்",
+    "description_en": "Fasten the helmet strap and wear a BIS-certified helmet. Use seat belts in both front and rear seats, even on short trips.",
+    "description_ta": "ஹெல்மெட்டின் பட்டையை இறுக்கமாக கட்டவும்; BIS சான்றளிக்கப்பட்ட ஹெல்மெட் அணியவும். குறுகிய தூரம் என்றாலும் முன், பின் இருக்கைகளில் சீட்பெல்ட் அணியவும்.",
+  },
+  {
+    "id": 7,
+    "title_en": "Help accident victims without fear",
+    "title_ta": "அச்சமின்றி விபத்து பாதிக்கப்பட்டவர்களுக்கு உதவுங்கள்",
+    "description_en": "Good Samaritans who help road accident victims in good faith are protected under Section 134A of the Motor Vehicles Act. Call 112 first.",
+    "description_ta": "சாலை விபத்து பாதிக்கப்பட்டவர்களுக்கு நல்லெண்ணத்துடன் உதவும் நல்ல உதவியாளர்கள் மோட்டார் வாகனச் சட்டம் பிரிவு 134A-இன் கீழ் பாதுகாக்கப்படுகிறார்கள். முதலில் 112-ஐ அழைக்கவும்.",
+  },
+  {
+    "id": 8,
+    "title_en": "Screenshot the evidence before blocking",
+    "title_ta": "பிளாக் செய்வதற்கு முன் ஆதாரங்களை ஸ்கிரீன்ஷாட் செய்யுங்கள்",
+    "description_en": "For online harassment, save messages, profile links, usernames and dates first. Then report to the platform and to cybercrime.gov.in.",
+    "description_ta": "இணைய துன்புறுத்தலுக்கு, முதலில் செய்திகள், சுயவிவர இணைப்புகள், பயனர்பெயர்கள் மற்றும் தேதிகளை சேமிக்கவும். பின்னர் தளத்திற்கும் cybercrime.gov.in-க்கும் புகாரளிக்கவும்.",
+  },
+  {
+    "id": 9,
+    "title_en": "Use a code word for trusted check-ins",
+    "title_ta": "பாதுகாப்பு உறுதிப்படுத்தலுக்கு ரகசிய சொல் வைத்திருங்கள்",
+    "description_en": "Agree on a simple code word with family or friends. Sending it can quietly signal that you feel unsafe and need a call or help.",
+    "description_ta": "குடும்பத்தினர் அல்லது நண்பர்களுடன் எளிய ரகசிய சொல்லை ஒப்புக்கொள்ளுங்கள். அதை அனுப்புவது நீங்கள் பாதுகாப்பற்றதாக உணர்வதையும் உதவி தேவை என்பதையும் அமைதியாகத் தெரிவிக்கும்.",
+  },
+  {
+    "id": 10,
+    "title_en": "Think before you transfer property",
+    "title_ta": "சொத்தை மாற்றுவதற்கு முன் நன்கு யோசியுங்கள்",
+    "description_en": "A gift deed or sale deed is hard to reverse. Seniors should get independent legal advice and understand Section 23 of the Maintenance and Welfare of Parents and Senior Citizens Act, 2007.",
+    "description_ta": "தானசாசனம் அல்லது விற்பனைச் சட்டம் (sale deed) பின்னர் ரத்து செய்வது கடினம். மூத்தோர் சுயேச்சையான சட்ட ஆலோசனை பெற்று, 2007 மூத்தோர் பராமரிப்பு சட்டம் பிரிவு 23-ஐ புரிந்துகொள்ள வேண்டும்.",
+  },
+  {
+    "id": 11,
+    "title_en": "Pause before sharing a 'digital arrest' call",
+    "title_ta":
+        "'டிஜிட்டல் அரெஸ்ட்' அழைப்பை நம்பி பணம் அனுப்புவதற்கு முன் நிற்கவும்",
+    "description_en": "Police, CBI and courts do not conduct arrests over video calls or demand money transfers. Disconnect, verify through an official number and call 1930.",
+    "description_ta": "காவல்துறை, CBI அல்லது நீதிமன்றம் வீடியோ அழைப்பில் கைது செய்யவோ பணப் பரிவர்த்தனை கேட்கவோ செய்யாது. அழைப்பை துண்டித்து, அதிகாரப்பூர்வ எண்ணில் சரிபார்த்து, 1930-ஐ அழைக்கவும்.",
+  },
+  {
+    "id": 12,
+    "title_en": "Children are never at fault in abuse",
+    "title_ta": "துன்புறுத்தலில் குழந்தைகள் ஒருபோதும் குற்றவாளிகள் அல்ல",
+    "description_en": "Listen calmly, do not blame or repeatedly question the child, ensure safety and report to 1098 or the police. Reporting child sexual abuse is mandatory.",
+    "description_ta": "அமைதியாகக் கேளுங்கள்; குழந்தையை குறை கூறவோ திரும்பத் திரும்ப விசாரிக்கவோ வேண்டாம். பாதுகாப்பை உறுதிப்படுத்தி 1098 அல்லது காவல்துறைக்கு தெரிவிக்கவும். குழந்தை பாலியல் வன்முறையை புகாரளிப்பது கட்டாயம்.",
+  },
+];

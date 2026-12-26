@@ -1,0 +1,21 @@
+# Static analysis configuration for SAFELY.
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+    - web/**
+    - lib/localization/generated/**
+    - lib/database/seed_data/**
+  errors:
+    # Flutter 3.50 flags package:flutter/material.dart in favor of the
+    # experimental material_ui package. SAFELY intentionally uses the stable
+    # Flutter Material library that ships with the SDK and l10n generator.
+    deprecated_member_use: ignore
+
+linter:
+  rules:
+    avoid_print: true
+    prefer_single_quotes: true
+    unnecessary_underscores: false
